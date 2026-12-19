@@ -1,0 +1,6 @@
+{
+  "name": "GRAVITY — Digital Studio",
+  "description": "GRAVITY is an independent digital studio creating experiences with clarity, presence, and weight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
